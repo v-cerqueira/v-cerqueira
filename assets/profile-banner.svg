@@ -1,20 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
 <title id="title">Vinicius Cerqueira — Dados, Automação e Inteligência Artificial</title>
-<desc id="desc">Apresentação profissional em azul marinho e ciano, com linhas que conectam dados e aplicações.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#132C4C"/></linearGradient><linearGradient id="line"><stop stop-color="#36D4CB"/><stop offset="1" stop-color="#3987FF"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#C6E4FF" stroke-opacity=".045"/></pattern></defs>
-<rect width="1200" height="320" rx="20" fill="url(#bg)"/><rect width="1200" height="320" rx="20" fill="url(#grid)"/>
-<rect x="56" y="56" width="34" height="4" rx="2" fill="#36D4CB"/>
-<text x="104" y="63" fill="#91AFCC" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">DADOS · CÓDIGO · PROCESSOS</text>
-<text x="54" y="145" fill="#F1F6FC" font-family="Arial, sans-serif" font-weight="700" font-size="57" letter-spacing="-2">Vinicius Cerqueira</text>
-<text x="57" y="192" fill="#A9C4DF" font-family="Arial, sans-serif" font-size="22">Da análise de dados à construção de soluções.</text>
-<rect x="56" y="235" width="77" height="30" rx="15" fill="#36D4CB" fill-opacity=".12" stroke="#36D4CB" stroke-opacity=".35"/>
-<text x="94" y="255" text-anchor="middle" fill="#8DEAE4" font-family="Arial, sans-serif" font-size="12">DADOS</text>
-<rect x="145" y="235" width="121" height="30" rx="15" fill="#36D4CB" fill-opacity=".12" stroke="#36D4CB" stroke-opacity=".35"/>
-<text x="205" y="255" text-anchor="middle" fill="#8DEAE4" font-family="Arial, sans-serif" font-size="12">AUTOMAÇÃO</text>
-<rect x="278" y="235" width="58" height="30" rx="15" fill="#3987FF" fill-opacity=".15" stroke="#3987FF" stroke-opacity=".45"/>
-<text x="307" y="255" text-anchor="middle" fill="#ADD0FF" font-family="Arial, sans-serif" font-size="12">IA</text>
-<g fill="none" stroke="url(#line)" stroke-width="2"><path d="M850 91h80l40 40h118"/><path d="M850 160h105l48 48h85"/><path d="M850 230h60l48-48h130"/><path d="M930 91v139" stroke-opacity=".25"/></g>
-<g fill="#101F35" stroke="#36D4CB" stroke-width="2"><circle cx="850" cy="91" r="7"/><circle cx="850" cy="160" r="7"/><circle cx="850" cy="230" r="7"/></g>
-<g fill="#3987FF"><circle cx="1088" cy="131" r="5"/><circle cx="1088" cy="208" r="5"/><circle cx="1088" cy="182" r="5"/></g>
-<text x="1138" y="284" text-anchor="end" fill="#6B8BAC" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">v-cerqueira</text>
-</svg>
+<desc id="desc">Banner editorial com fundo marfim, nome em tipografia preta e painel azul cobalto com monograma VC.</desc>
+<defs><clipPath id="frame"><rect width="1200" height="380" rx="12"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="380" fill="#F4F1E9"/>
+<rect x="900" width="300" height="380" fill="#264BEE"/>
+<rect x="48" y="42" width="9" height="9" fill="#264BEE"/>
+<text x="70" y="52" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#4B4A46" letter-spacing="2.3">TECNOLOGIA COM VISÃO DE NEGÓCIO</text>
+<g font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="700" letter-spacing="-5" fill="#171917">
+<text x="43" y="164">Vinicius</text>
+<text x="43" y="258">Cerqueira<tspan fill="#264BEE">.</tspan></text>
+</g>
+<path d="M48 293H851" stroke="#D2CFC6"/>
+<text x="48" y="332" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#383B37">Dados<tspan dx="18" fill="#264BEE">/</tspan><tspan dx="18">Automação</tspan><tspan dx="18" fill="#264BEE">/</tspan><tspan dx="18">Inteligência Artificial</tspan></text>
+<text x="932" y="53" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#DCE3FF" letter-spacing="2">PORTFÓLIO</text>
+<text x="1046" y="239" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="128" font-weight="700" letter-spacing="-16" fill="#F4F1E9">VC</text>
+<path d="M932 293H1168" stroke="#9BADFF" stroke-opacity=".5"/>
+<text x="932" y="332" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#F4F1E9" letter-spacing=".6">@v-cerqueira</text>
+<path d="M1144 49h20v20m0-20-25 25" stroke="#F4F1E9" stroke-width="2" fill="none"/>
+</g></svg>
